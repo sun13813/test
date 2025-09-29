@@ -4,7 +4,7 @@ import os
 import glob
 import matplotlib.pyplot as plt
 
-landsat_root = '/share/project-2/HI/Suwon_urban_tree/landsat'
+landsat_root = '/share/'
 
 # -------------------------------
 # 🔹 MTL 파일 파싱 함수
